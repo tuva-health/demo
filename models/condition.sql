@@ -7,6 +7,7 @@ select {% if target.type == 'fabric' %} top 0 {% else %}{% endif %}
     , cast(null as {{ dbt.type_string() }} ) as claim_id
     , cast(null as date) as recorded_date
     , cast(null as date) as onset_date
+    
     , cast(null as date) as resolved_date
     , cast(null as {{ dbt.type_string() }} ) as status
     , cast(null as {{ dbt.type_string() }} ) as condition_type
